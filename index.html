@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saturn → BigBang → AshtonSW</title>
+    <style>
+      html, body { margin: 0; padding: 0; overflow: hidden; background: #000; }
+      #app { width: 100vw; height: 100vh; }
+
+      video {
+        position: fixed;
+        right: 12px;
+        bottom: 12px;
+        width: 220px;
+        height: auto;
+        opacity: 0.14;
+        border-radius: 12px;
+        transform: scaleX(-1);
+        z-index: 10;
+      }
+
+      .hud {
+        position: fixed;
+        left: 16px;
+        bottom: 16px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        z-index: 10;
+        user-select: none;
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 13px;
+        color: rgba(255,255,255,0.78);
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 10px;
+        border: 1px solid rgba(255,255,255,0.14);
+        border-radius: 999px;
+        background: rgba(255,255,255,0.06);
+        backdrop-filter: blur(6px);
+      }
+
+      #debug {
+        position: fixed;
+        left: 16px;
+        top: 16px;
+        z-index: 10;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        color: rgba(255,255,255,0.85);
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(255,255,255,0.14);
+        background: rgba(0,0,0,0.35);
+        backdrop-filter: blur(6px);
+        line-height: 1.45;
+        white-space: pre;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <video id="video" autoplay playsinline muted></video>
+
+    <!-- <div id="debug">loading...</div> -->
+<!-- 
+    <div class="hud">
+      <span class="chip">손 펴기(0.2s): 빅뱅 확산 + 중앙 AshtonSW</span>
+      <span class="chip">주먹: 빠른 토성 복귀</span>
+      <span class="chip">핀치: 폭발 강도↑</span>
+    </div> -->
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
